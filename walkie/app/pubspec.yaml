@@ -1,0 +1,34 @@
+name: walkie
+description: Walkie-talkie app (offline mesh + internet, E2E encrypted, PTT voice, chat, files, live positions)
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  nearby_connections: ^4.3.0
+  mqtt_client: ^10.2.0
+  typed_data: ^1.3.2
+  cryptography: ^2.7.0
+  cryptography_flutter: ^2.3.2
+  permission_handler: ^11.3.1
+  crypto: ^3.0.3
+  shared_preferences: ^2.2.3
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^12.0.0
+  record: ^5.1.2
+  audioplayers: ^6.0.0
+  file_picker: ^8.0.6
+  path_provider: ^2.1.3
+  open_filex: ^4.4.0
+  shamsi_date: ^1.1.1
+  intl: ^0.19.0
+
+flutter:
+  uses-material-design: true
